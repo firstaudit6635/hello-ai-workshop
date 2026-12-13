@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello AI Workshop</title>
+<style>
+  body { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; margin: 0; min-height: 100vh;
+         display: flex; align-items: center; justify-content: center; background: #f4f6fb; color: #1f2937; }
+  main { background: #fff; padding: 2.5rem 3rem; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.08);
+         text-align: center; max-width: 480px; }
+  h1 { margin-top: 0; color: #2563eb; }
+  #message { font-size: 1.1rem; min-height: 1.6em; }
+  button { margin-top: 1rem; padding: .7rem 1.6rem; font-size: 1rem; border: 0; border-radius: 8px;
+           background: #2563eb; color: #fff; cursor: pointer; }
+  button:hover { background: #1d4ed8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hello AI Workshop</h1>
+  <p>ยินดีต้อนรับสู่เวิร์กช็อปทดลองใช้ AI (ข้อความสมมติสำหรับทดสอบ)</p>
+  <p id="message">กดปุ่มด้านล่างเพื่อดูข้อความใหม่</p>
+  <button id="btn" type="button">กดฉันสิ</button>
+</main>
+<script>
+  const messages = [
+    "สวัสดี! ปุ่มทำงานแล้ว 🎉",
+    "ขอให้สนุกกับการเรียนรู้ AI",
+    "นี่คือข้อความสมมติเพื่อการทดสอบ",
+    "กลับมาที่ข้อความแรกอีกครั้ง"
+  ];
+  let i = 0;
+  document.getElementById("btn").addEventListener("click", () => {
+    document.getElementById("message").textContent = messages[i % messages.length];
+    i++;
+  });
+</script>
+</body>
+</html>
